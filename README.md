@@ -18,7 +18,7 @@ Daily DSA in Python + SQL practice - focused on patterns used in AI/ML engineeri
 ### 👨‍💻 DSA
 | Difficulty | Solved 
 |------------|--------|
-| 🟢 Easy    | 56     |
+| 🟢 Easy    | 57     |
 | 🟡 Medium  | 72     |
 | 🔴 Hard    | 42    |
 | **Total**  | **170** |
